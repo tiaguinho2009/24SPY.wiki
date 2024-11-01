@@ -2,7 +2,7 @@ To be able to view the ATC24 Online ATCs you will have to be a member of the off
 
 ![image](https://github.com/user-attachments/assets/bbaafc32-889a-46f1-bae3-9613953a985a)
 
-Then go to the [ATC24 Radar website](https://tiaguinho2009.github.io/ATC24-Radar/) and go to settings.
+Then go to the [24SPY website](https://tiaguinho2009.github.io/24SPY/) and go to settings.
 
 ![image](https://github.com/user-attachments/assets/8ba71d51-349e-494a-8361-c4d08175b7c9)
 
