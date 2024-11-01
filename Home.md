@@ -1,3 +1,3 @@
-Welcome to the ATC24-Radar wiki!
+Welcome to the 24SPY wiki!
 
 Here you can find how to use the website :D
